@@ -99,13 +99,13 @@ This removes two selected feature contributions and reports the change in next-t
 
 ### 3. Work with a coding agent
 
-Open the checkout in your coding-agent environment and start with [AGENTS.md](AGENTS.md). To use EverResearch's shared maintenance tools, run these commands at the SAEBase root. The first command installs the [EverResearch revision verified with this checkout](https://github.com/OpenSAE/EverResearch/commit/fb8a5da65fdf206789b68f3031582fb6b9c7320d) in a separate tool environment.
+Open the checkout in your coding-agent environment and start with [AGENTS.md](AGENTS.md). To use EverResearch's shared maintenance tools, run these commands at the SAEBase root. The first command installs the [EverResearch 0.3.2 wheel](https://github.com/OpenSAE/EverResearch/releases/tag/v0.3.2) in a separate tool environment.
 
 ```bash
-uv tool install 'ever-research @ git+https://github.com/OpenSAE/EverResearch.git@fb8a5da65fdf206789b68f3031582fb6b9c7320d'
+uv tool install --upgrade https://github.com/OpenSAE/EverResearch/releases/download/v0.3.2/ever_research-0.3.2-py3-none-any.whl
 rh --version
 rh projects setup-maintenance . --online
-python -IS .researchharness/maintain.py status
+python -IS .everresearch/maintain.py status
 ```
 
 The connection is local to this checkout. For contribution checks, include the quality dependencies when installing SAEBase. For example, use `python -m pip install -e ".[analysis,quality]"` for model analysis and the pinned Ruff version.
