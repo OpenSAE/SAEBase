@@ -77,3 +77,6 @@ experiments/
 /assets/*
 !/assets/research_lab/
 /.researchharness/.initial-setup.lock
+
+# Keep local EverResearch bindings, backups and operation records private.
+/.everresearch/
