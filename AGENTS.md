@@ -85,7 +85,7 @@ Use the project instructions above for ordinary work and read-only inspection. E
 
 - **First use.** If `.everresearch/mode.toml` is missing and the user has authorized EverResearch setup, run `rh projects setup-maintenance . --online` for online maintenance or `rh projects setup-maintenance .` for a standalone checkout. An older `mode.json` requires a current mode selection as well.
 - **Offline maintenance.** With `enabled = false`, use the [offline guide](.everresearch/offline/operations.md).
-- **Online maintenance.** With `enabled = true`, run `python -IS .everresearch/maintain.py status` and follow the relevant section of the reported guide. If the connection fails, report the error and pause work that needs the central guide.
+- **Online maintenance.** With `enabled = true`, run `python -IS .everresearch/maintain.py status` and then `python -IS .everresearch/maintain.py guide` with EverResearch 0.4.0. Register project reads, changes and commands through that launcher. If the connection fails, report the error and pause work that needs the central guide.
 
 For an authorized structure check, run `python -IS .everresearch/maintain.py check` from the project root. Use the project's own entry points to install, run tasks, and read their results.
 <!-- /everresearch:mode -->
